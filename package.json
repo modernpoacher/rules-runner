@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@sequencemedia/eslint-config-standard": "0.4.12",
-    "@sequencemedia/eslint-config-typescript": "0.2.27",
+    "@sequencemedia/eslint-config-typescript": "0.2.28",
     "@types/debug": "^4.1.13",
     "chai": "^6.3.0",
     "cross-env": "^10.1.0",
